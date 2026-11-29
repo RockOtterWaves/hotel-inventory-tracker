@@ -14576,8 +14576,8 @@
     "Tarzana Inn": {
       "date": "2026-11-29",
       "occ": 69.4,
-      "adr": 146.51,
-      "rev": 101.68,
+      "adr": 130.11,
+      "rev": 90.3,
       "sold": 34,
       "remaining": 15,
       "capacity": 49,
@@ -14586,23 +14586,23 @@
           "room_type": "Standard Room",
           "available": true,
           "rooms_left": 5,
-          "rate": 134.0
+          "rate": 119.0
         },
         {
           "room_type": "Rooms",
           "available": true,
           "rooms_left": 5,
-          "rate": 152.76
+          "rate": 135.66
         },
         {
           "room_type": "Deluxe Double Queen",
           "available": true,
           "rooms_left": 5,
-          "rate": 152.76
+          "rate": 135.66
         }
       ],
-      "last_scan_utc": "2026-11-29T07:54:45.513303",
-      "valid_snapshots": 1
+      "last_scan_utc": "2026-11-29T10:51:06.689831",
+      "valid_snapshots": 2
     },
     "Sea Air Inn": {
       "date": "2026-11-29",
@@ -14620,8 +14620,8 @@
           "rate": 0
         }
       ],
-      "last_scan_utc": "2026-11-29T07:54:51.660251",
-      "valid_snapshots": 1
+      "last_scan_utc": "2026-11-29T10:51:12.899701",
+      "valid_snapshots": 2
     },
     "Blufftop Inn": {
       "date": "2026-11-29",
@@ -14639,8 +14639,8 @@
           "rate": 0
         }
       ],
-      "last_scan_utc": "2026-11-29T07:55:07.941061",
-      "valid_snapshots": 1
+      "last_scan_utc": "2026-11-29T10:51:18.699444",
+      "valid_snapshots": 2
     }
   }
 }
