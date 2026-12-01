@@ -14743,8 +14743,8 @@
           "rate": 147.06
         }
       ],
-      "last_scan_utc": "2026-12-01T19:50:26.361563",
-      "valid_snapshots": 3
+      "last_scan_utc": "2026-12-01T21:57:12.849151",
+      "valid_snapshots": 4
     },
     "Sea Air Inn": {
       "date": "2026-12-01",
@@ -14762,57 +14762,27 @@
           "rate": 0
         }
       ],
-      "last_scan_utc": "2026-12-01T19:50:32.198490",
-      "valid_snapshots": 3
+      "last_scan_utc": "2026-12-01T21:57:19.494660",
+      "valid_snapshots": 4
     },
     "Blufftop Inn": {
       "date": "2026-12-01",
-      "occ": 46.9,
-      "adr": 100.82,
-      "rev": 47.28,
-      "sold": 15,
-      "remaining": 17,
+      "occ": 100.0,
+      "adr": 0.0,
+      "rev": 0.0,
+      "sold": 32,
+      "remaining": 0,
       "capacity": 32,
       "rooms": [
         {
-          "room_type": "Standard Room",
-          "available": true,
-          "rooms_left": 5,
-          "rate": 74.49
-        },
-        {
-          "room_type": "Rooms",
-          "available": true,
-          "rooms_left": 1,
-          "rate": 85.44
-        },
-        {
-          "room_type": "Only 1 rooms left",
-          "available": true,
-          "rooms_left": 1,
-          "rate": 85.44
-        },
-        {
-          "room_type": "Comfort King Suite",
-          "available": true,
-          "rooms_left": 4,
-          "rate": 85.44
-        },
-        {
-          "room_type": "Only 4 rooms left",
-          "available": true,
-          "rooms_left": 4,
-          "rate": 102.64
-        },
-        {
-          "room_type": "Only 2 rooms left",
-          "available": true,
-          "rooms_left": 2,
-          "rate": 171.46
+          "room_type": "Sold Out",
+          "available": false,
+          "rooms_left": 0,
+          "rate": 0
         }
       ],
-      "last_scan_utc": "2026-12-01T19:50:37.864053",
-      "valid_snapshots": 3
+      "last_scan_utc": "2026-12-01T21:57:25.846016",
+      "valid_snapshots": 4
     }
   }
 }
