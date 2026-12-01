@@ -14713,5 +14713,106 @@
       "last_scan_utc": "2026-12-01T04:21:53.461807",
       "valid_snapshots": 4
     }
+  },
+  "2026-12-01": {
+    "Tarzana Inn": {
+      "date": "2026-12-01",
+      "occ": 69.4,
+      "adr": 135.57,
+      "rev": 94.09,
+      "sold": 34,
+      "remaining": 15,
+      "capacity": 49,
+      "rooms": [
+        {
+          "room_type": "Standard Room",
+          "available": true,
+          "rooms_left": 5,
+          "rate": 124.0
+        },
+        {
+          "room_type": "Rooms",
+          "available": true,
+          "rooms_left": 5,
+          "rate": 141.36
+        },
+        {
+          "room_type": "Deluxe Double Queen",
+          "available": true,
+          "rooms_left": 5,
+          "rate": 141.36
+        }
+      ],
+      "last_scan_utc": "2026-12-01T10:08:33.317263",
+      "valid_snapshots": 1
+    },
+    "Sea Air Inn": {
+      "date": "2026-12-01",
+      "occ": 100.0,
+      "adr": 0.0,
+      "rev": 0.0,
+      "sold": 24,
+      "remaining": 0,
+      "capacity": 24,
+      "rooms": [
+        {
+          "room_type": "Sold Out",
+          "available": false,
+          "rooms_left": 0,
+          "rate": 0
+        }
+      ],
+      "last_scan_utc": "2026-12-01T10:08:39.852656",
+      "valid_snapshots": 1
+    },
+    "Blufftop Inn": {
+      "date": "2026-12-01",
+      "occ": 46.9,
+      "adr": 100.82,
+      "rev": 47.28,
+      "sold": 15,
+      "remaining": 17,
+      "capacity": 32,
+      "rooms": [
+        {
+          "room_type": "Standard Room",
+          "available": true,
+          "rooms_left": 5,
+          "rate": 74.49
+        },
+        {
+          "room_type": "Rooms",
+          "available": true,
+          "rooms_left": 1,
+          "rate": 85.44
+        },
+        {
+          "room_type": "Only 1 rooms left",
+          "available": true,
+          "rooms_left": 1,
+          "rate": 85.44
+        },
+        {
+          "room_type": "Comfort King Suite",
+          "available": true,
+          "rooms_left": 4,
+          "rate": 85.44
+        },
+        {
+          "room_type": "Only 4 rooms left",
+          "available": true,
+          "rooms_left": 4,
+          "rate": 102.64
+        },
+        {
+          "room_type": "Only 2 rooms left",
+          "available": true,
+          "rooms_left": 2,
+          "rate": 171.46
+        }
+      ],
+      "last_scan_utc": "2026-12-01T10:08:46.352799",
+      "valid_snapshots": 1
+    }
   }
 }
