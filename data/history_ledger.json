@@ -15235,8 +15235,8 @@
           "rate": 158.46
         }
       ],
-      "last_scan_utc": "2026-12-12T11:27:31.856120",
-      "valid_snapshots": 1
+      "last_scan_utc": "2026-12-12T17:12:34.631710",
+      "valid_snapshots": 2
     },
     "Sea Air Inn": {
       "date": "2026-12-12",
@@ -15254,8 +15254,8 @@
           "rate": 0
         }
       ],
-      "last_scan_utc": "2026-12-12T11:27:37.690094",
-      "valid_snapshots": 1
+      "last_scan_utc": "2026-12-12T17:12:40.335384",
+      "valid_snapshots": 2
     },
     "Blufftop Inn": {
       "date": "2026-12-12",
@@ -15273,8 +15273,8 @@
           "rate": 0
         }
       ],
-      "last_scan_utc": "2026-12-12T11:27:43.278690",
-      "valid_snapshots": 1
+      "last_scan_utc": "2026-12-12T17:12:45.881024",
+      "valid_snapshots": 2
     }
   }
 }
