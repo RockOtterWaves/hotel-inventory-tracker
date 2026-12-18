@@ -15519,5 +15519,38 @@
       "last_scan_utc": "2026-12-15T19:49:21.415554",
       "valid_snapshots": 2
     }
+  },
+  "2026-12-17": {
+    "Tarzana Inn": {
+      "date": "2026-12-17",
+      "occ": 69.4,
+      "adr": 146.51,
+      "rev": 101.68,
+      "sold": 34,
+      "remaining": 15,
+      "capacity": 49,
+      "rooms": [
+        {
+          "room_type": "Standard Room",
+          "available": true,
+          "rooms_left": 5,
+          "rate": 134.0
+        },
+        {
+          "room_type": "Rooms",
+          "available": true,
+          "rooms_left": 5,
+          "rate": 152.76
+        },
+        {
+          "room_type": "Deluxe Double Queen",
+          "available": true,
+          "rooms_left": 5,
+          "rate": 152.76
+        }
+      ],
+      "last_scan_utc": "2026-12-18T05:51:28.523476",
+      "valid_snapshots": 1
+    }
   }
 }
